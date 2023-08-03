@@ -1,3 +1,3 @@
 Welcome to the testLink wiki!
 
-[cgcloud://](Click me)
+[Click me](cgcloud://)
